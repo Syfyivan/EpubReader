@@ -103,7 +103,7 @@ const optimized = await aiAssistant.optimizePrompt(
 
 ```typescript
 export const DASHSCOPE_CONFIG = {
-  API_KEY: "sk-60af58b5c55947e38b08e2dc212bfb07",
+  API_KEY: import.meta.env.VITE_DASHSCOPE_API_KEY || "",
   BASE_URL: "https://dashscope.aliyuncs.com/compatible-mode/v1",
   
   MODELS: {

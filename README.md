@@ -135,8 +135,8 @@ const markdown = await storage.exportToMarkdown(bookId);
 
 ```bash
 # 克隆项目
-git clone https://github.com/yourusername/epub-reader.git
-cd epub-reader
+git clone https://github.com/Syfyivan/EpubReader.git
+cd EpubReader
 
 # 安装前端依赖
 npm install
@@ -155,18 +155,15 @@ npm run dev
 
 ### 环境配置
 
-后端 API Key 已在 `backend/.env` 文件中预配置，可以直接使用。如需修改：
+在 `backend/.env` 中配置你自己的 DashScope API Key（请勿将真实密钥提交到代码仓库）：
 
 ```bash
-# 编辑后端环境变量
 # backend/.env
-DASHSCOPE_API_KEY=sk-60af58b5c55947e38b08e2dc212bfb07
+DASHSCOPE_API_KEY=your-dashscope-api-key-here
 DASHSCOPE_BASE_URL=https://dashscope.aliyuncs.com/compatible-mode/v1
 PORT=3001
 FRONTEND_URL=http://localhost:5173
 ```
-
-**注意**：项目已经配置好了 API Key，可以直接使用！
 
 ## 🎮 使用方法
 
@@ -318,14 +315,8 @@ npm run preview
 ### 运行测试
 
 ```bash
-# 单元测试
-npm run test
-
-# E2E 测试
-npm run test:e2e
-
-# 覆盖率报告
-npm run test:coverage
+# 单元测试（Node.js 22+）
+npm test
 ```
 
 ## 🤝 贡献指南
@@ -417,10 +408,9 @@ await mcpClient.connect('/path/to/custom-mcp-server');
 
 ## 📧 联系方式
 
-- 作者：Your Name
-- 邮箱：your.email@example.com
-- 项目主页：https://github.com/yourusername/epub-reader
-- 问题反馈：https://github.com/yourusername/epub-reader/issues
+- 作者：[@Syfyivan](https://github.com/Syfyivan)
+- 项目主页：https://github.com/Syfyivan/EpubReader
+- 问题反馈：https://github.com/Syfyivan/EpubReader/issues
 
 ---
 

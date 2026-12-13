@@ -54,6 +54,7 @@ coverage
 # IDEs
 .vscode/
 .idea/
+.cursor/
 *.sublime-project
 *.sublime-workspace
 

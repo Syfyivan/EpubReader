@@ -4,10 +4,8 @@
  */
 
 export const DASHSCOPE_CONFIG = {
-  // API 密钥（需要在阿里云控制台获取）
-  API_KEY:
-    import.meta.env.VITE_DASHSCOPE_API_KEY ||
-    "sk-60af58b5c55947e38b08e2dc212bfb07",
+  // API 密钥（通过环境变量 VITE_DASHSCOPE_API_KEY 或页面设置配置）
+  API_KEY: import.meta.env.VITE_DASHSCOPE_API_KEY || "",
 
   // API 基础 URL（DashScope 兼容 OpenAI API）
   BASE_URL: "https://dashscope.aliyuncs.com/compatible-mode/v1",
